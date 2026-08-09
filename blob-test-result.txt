@@ -1,0 +1,11 @@
+32 uploaded.zip
+73480a95c6fe6429f2d292902ca4ed0745f39be810f828657dea384c3f3209d5  uploaded.zip
+uploaded.zip: data
+Archive:  uploaded.zip
+  End-of-central-directory signature not found.  Either this file is not
+  a zipfile, or it constitutes one disk of a multi-part archive.  In the
+  latter case the central directory and zipfile comment will be found on
+  the last disk(s) of this archive.
+unzip:  cannot find zipfile directory in one of uploaded.zip or
+        uploaded.zip.zip, and cannot find uploaded.zip.ZIP, period.
+unzip_exit=9
