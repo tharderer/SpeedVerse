@@ -1,9 +1,0 @@
-name: ChatGPT deploy staging
-on:
-  workflow_dispatch:
-
-jobs:
-  noop:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "staging"
